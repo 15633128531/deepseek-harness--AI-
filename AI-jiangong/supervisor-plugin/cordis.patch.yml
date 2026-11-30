@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-supervisor
+      name: '@local/dsh-supervisor'
+      config: {}

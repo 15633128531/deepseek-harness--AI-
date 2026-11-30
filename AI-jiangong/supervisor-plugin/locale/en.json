@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Supervisor",
+    "description": "Projects each conversation turn into a frozen, downward-growing progress tree with a goal anchor."
+  }
+}
